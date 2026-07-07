@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>霓虹贪吃蛇 · Neon Snake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-wrapper" id="gameWrapper">
+    <canvas id="gameCanvas"></canvas>
+
+    <!-- START SCREEN -->
+    <div class="overlay active" id="menuOverlay">
+        <div class="title-main">Snake</div>
+        <div class="title-sub">霓 虹 贪 吃 蛇</div>
+        <button class="btn" id="btnStart">开始游戏</button>
+        <div class="high-score" id="menuHighScore"></div>
+    </div>
+
+    <!-- PAUSE SCREEN -->
+    <div class="overlay" id="pauseOverlay">
+        <div class="pause-text">暂  停</div>
+        <button class="btn btn-small" id="btnResume">继续</button>
+    </div>
+
+    <!-- GAME OVER SCREEN -->
+    <div class="overlay" id="gameOverOverlay">
+        <div class="go-title">Game Over</div>
+        <div class="go-stats">
+            <span><span class="val" id="goScore">0</span>得分</span>
+            <span><span class="val" id="goCombo">0</span>最高连击</span>
+            <span><span class="val" id="goLevel">1</span>等级</span>
+        </div>
+        <div class="new-best" id="goNewBest" style="display:none">🎉 新纪录！</div>
+        <button class="btn btn-small" id="btnRestart">再来一局</button>
+    </div>
+
+    <!-- MOBILE D-PAD -->
+    <div class="dpad" id="dpad">
+        <button class="up">▲</button>
+        <button class="lt">◀</button>
+        <button class="rt">▶</button>
+        <button class="dn">▼</button>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
